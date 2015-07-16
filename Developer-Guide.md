@@ -1,12 +1,13 @@
 This guide is intended for those who wish to:
 
-Contribute code improvements to the Gmote application
-Customize a build of the Gmote application
-In order to work with the Gmote app as a developer, it's recommended that:
+* Contribute code improvements to the Gmote application
+* Customize a build of the Gmote application
 
-You know Java, since the Gmote is an Android app written in Java.
-You're comfortable with how to create an Android project and run a debugger.
-You understand the fundamentals of Android app design.
+In order to work with the Gmote app as a developer, it's recommended that:
+- You know Java, since the Gmote is an Android app written in Java.
+- You're comfortable with how to create an Android project and run a debugger.
+- You understand the fundamentals of Android app design.
+
 If that sounds like you, then continue reading to get started.
 
 ### Section 1: Get the [Source Code](https://github.com/gracedigital/gmote-android/wiki/Source-Code)
