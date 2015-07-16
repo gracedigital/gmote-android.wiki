@@ -1,4 +1,4 @@
-###  Grace Digital, Inc.
+####  Grace Digital, Inc.
 
 Grace Digital was founded in 2007 and began producing internet radios soon after. Their line of [Internet Radios](https://gracedigital.com/product-category/internet-radios/) range in feature and function. What they do share in common is that they all come with a standard wireless remote control.
 
