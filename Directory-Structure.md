@@ -1,5 +1,3 @@
-Directory structure
-
 The the Gmote application directory and file structure is as follows:
 
 GraceRemote - contains the files for the user interface
