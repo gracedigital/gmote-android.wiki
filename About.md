@@ -1,0 +1,5 @@
+###  Grace Digital, Inc.
+
+Grace Digital was founded in 2007 and began producing internet radios soon after. Their line of [Internet Radios](https://gracedigital.com/product-category/internet-radios/) range in feature and function. What they do share in common is that they all come with a standard wireless remote control.
+
+However it never fails that remotes get lost, misplaced or their or the batteries just die. The Grace Digital Remote Control "[Gmote](https://play.google.com/store/apps/details?id=com.grace.remote)" application was created to bypass those issues. The Gmote gives end users an easier way to control their Grace Digital Internet Radio from the Android device they're already carrying around. It gives end users nearly all the functionality built into the radio but also give users the ability to control multiple radios.
