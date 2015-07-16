@@ -4,3 +4,6 @@ The latest publicly available build of the project is available on the Google Pl
 
 ### [UPnP](https://github.com/gracedigital/gmote-android/wiki/UPnP)
 Universal Plug and Play. You're probably familiar with the term. The radios use it to send and receive instructions and data. Communication is key!
+
+### [Developer Guide](https://github.com/gracedigital/gmote-android/wiki/Developer-Guide)
+If you want to contribute to the project, or even just tinker on your own, this guide explains how to get the source and work with it.
