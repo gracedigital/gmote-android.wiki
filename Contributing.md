@@ -6,4 +6,4 @@ If you want to submit code, please use a GitHub pull request. This is the fastes
 
 ### Test It
 
-Please make sure that you have tested your changes thoroughly. At a minimum, you should run the application on your own Android device. Also, running your build on an external testing platform like AppThwack might be worth it.
+Please make sure that you have tested your changes thoroughly. At a minimum, you should run the application on your own Android device. Also, running your build on an external testing platform like [AppThwack](https://appthwack.com/) might be worth it.
