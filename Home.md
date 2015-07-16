@@ -7,3 +7,6 @@ Universal Plug and Play. You're probably familiar with the term. The radios use 
 
 ### [Developer Guide](https://github.com/gracedigital/gmote-android/wiki/Developer-Guide)
 If you want to contribute to the project, or even just tinker on your own, this guide explains how to get the source and work with it.
+
+### [Directory Structure](https://github.com/gracedigital/gmote-android/wiki/Directory-Structure)
+How the files are organized
